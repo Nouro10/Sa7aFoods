@@ -1,0 +1,49 @@
+{
+  "name": "sa7afoods",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node ./node_modules/next/dist/bin/next dev",
+    "build": "node ./node_modules/next/dist/bin/next build",
+    "start": "node ./node_modules/next/dist/bin/next start",
+    "lint": "node ./node_modules/eslint/bin/eslint.js",
+    "seed": "node ./node_modules/tsx/dist/cli.mjs prisma/seed.ts",
+    "demo": "node ./node_modules/tsx/dist/cli.mjs prisma/demoorders.ts",
+    "backfill": "node ./node_modules/tsx/dist/cli.mjs prisma/backfill.ts",
+    "inventory": "node ./node_modules/tsx/dist/cli.mjs prisma/inventory.ts",
+    "cleanup": "node ./node_modules/tsx/dist/cli.mjs prisma/cleanup.ts",
+    "test:api": "powershell -NoProfile -ExecutionPolicy Bypass -File tests/api.test.ps1",
+    "db:migrate": "node ./node_modules/prisma/build/index.js migrate dev"
+  },
+  "prisma": {
+    "seed": "node ./node_modules/tsx/dist/cli.mjs prisma/seed.ts"
+  },
+  "dependencies": {
+    "@prisma/adapter-better-sqlite3": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "@types/nodemailer": "^8.0.2",
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "clsx": "^2.1.1",
+    "jose": "^6.2.19",
+    "lucide-react": "^1.85.0",
+    "next": "16.4.6",
+    "nodemailer": "^10.6.3",
+    "prisma": "^7.10.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "tailwind-merge": "^3.7.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}
